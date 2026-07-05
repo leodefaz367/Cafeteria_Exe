@@ -2,7 +2,7 @@
 
 .Exe:
 https://epnecuador-my.sharepoint.com/:u:/g/personal/leonardo_defaz_epn_edu_ec/IQAn3qe8KRdSQLBv4hx6CkhrAfF6rW4giTM2bU1P4Twi_YE?e=n4W1UN
-
+"""
 Cafeteria/
  ├── src/
  │   ├── main/
@@ -15,7 +15,7 @@ Cafeteria/
  │
  ├── module-info.java
  ├── pom.xml
-
+"""
 1. mvn clean package
 
 2. Intento inicial con jlink (NO recomendado)
